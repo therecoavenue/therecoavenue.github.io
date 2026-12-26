@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ea">
+  <meta name="description" content="The Reco Avenue — your personal plug for clean fits &amp; lifestyle upgrades. Explore five menswear outfits and the styling details behind each one.">
+  <title>The Reco Avenue — Menswear Inspiration</title>
+  <link rel="icon" href="monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="home">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="tiktok" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M13.5 1.5H17a5.9 5.9 0 0 0 5 5.6v3.7a10 10 0 0 1-5-1.7V16a7.06 7.06 0 1 1-7.05-7.05c.4 0 .78.04 1.15.1v3.8a3.45 3.45 0 1 0 2.4 3.3V1.5Z"/>
+    </symbol>
+    <symbol id="northeast" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M2.5 12h19m-7.6-7.7 7.7 7.7-7.7 7.7"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M5.25 4.3c0-.9.7-1.55 1.6-1.55h10.3c.9 0 1.6.65 1.6 1.55v17L12 16.9l-6.75 4.4z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="burst" viewBox="0 0 40 40" fill="none">
+      <path d="M20 1v38M1 20h38M6.6 6.6l26.8 26.8m0-26.8L6.6 33.4M12.7 2.5l14.6 35M2.5 12.7l35 14.6m0-14.6-35 14.6m10.2 10.2 14.6-35" stroke="currentColor" stroke-width="2.4"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="logo" href="#home" aria-label="The Reco Avenue home"><img src="monogram.svg" alt="" width="76" height="50"></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#fits">The Fit Edit</a>
+        <a href="#notes">Style Notes</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="follow button" href="https://www.tiktok.com/@therecoavenue" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#tiktok"/></svg>
+        <span><span class="wide">Follow on </span>TikTok</span>
+        <svg class="icon small" aria-hidden="true"><use href="#northeast"/></svg><span class="sr-only"> (opens in a new tab)</span>
+      </a>
+      <button class="menu-toggle js-only" type="button" aria-label="Open menu" aria-controls="navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="intro">
+        <p class="eyebrow">Menswear inspiration</p>
+        <h1 id="page-title">The Reco<br><em>Avenue<span>.</span></em></h1>
+        <p class="tagline">Your personal plug for clean fits<br> &amp; lifestyle upgrades</p>
+        <a class="button primary" href="#fits">Explore the fits
+          <svg class="icon down" aria-hidden="true"><use href="#next"/></svg>
+        </a>
+      </div>
+      <div class="collage">
+        <div class="print">
+          <img class="cover" src="images/avenue.webp" width="1480" height="2220" fetchpriority="high"
+            alt="A beige knit over a white shirt with ivory trousers, black loafers and sunglasses on a garden terrace.">
+        </div>
+        <figure class="snapshot">
+          <div class="tape" aria-hidden="true"></div>
+          <div class="detail"><img class="cover" src="images/loafers.webp" width="920" height="1380" fetchpriority="high"
+            alt="Polished black loafers, tailored trousers and a green watch."></div>
+          <figcaption>All in the details</figcaption>
+        </figure>
+        <svg class="stamp" viewBox="0 0 140 140" aria-hidden="true">
+          <defs>
+            <path id="arc-top" d="M17 70a53 53 0 1 1 106 0"/>
+            <path id="arc-bottom" d="M8 70a62 62 0 1 0 124 0"/>
+          </defs>
+          <circle cx="70" cy="70" r="69" fill="currentColor"/>
+          <g fill="none" stroke="var(--cream)">
+            <circle cx="70" cy="70" r="65.5" stroke-width="1"/>
+            <circle cx="70" cy="70" r="46" stroke-width="1"/>
+            <g stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M62 55a8 8 0 1 1 12 7c-3 1.8-4 3.6-4 7m0 0c-3 0-6 1.8-9.5 4L38 86c-3 1.8-2.5 5 1.6 5h60.8c4 0 4.6-3.2 1.6-5L79.5 73c-3.5-2.2-6.5-4-9.5-4Z"/>
+            </g>
+          </g>
+          <g fill="var(--cream)" text-anchor="middle">
+            <text><textPath href="#arc-top" startOffset="50%">THE RECO AVENUE</textPath></text>
+            <text><textPath href="#arc-bottom" startOffset="50%">MENSWEAR</textPath></text>
+            <path d="m16 74 1.7 4.3L22 80l-4.3 1.7L16 86l-1.7-4.3L10 80l4.3-1.7zm108 0 1.7 4.3L130 80l-4.3 1.7L124 86l-1.7-4.3L118 80l4.3-1.7Z"/>
+          </g>
+        </svg>
+        <svg class="flourish" viewBox="0 0 85 88" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4">
+            <path d="M56 50Q29 19 23 18M69 39Q65 14 66 7M44 66Q17 57 6 60"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="fits" class="fits" aria-labelledby="fit-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="fit-title"><svg class="burst" aria-hidden="true"><use href="#burst"/></svg>The Fit <em>Edit</em></h2>
+          <button class="saved-toggle js-only" type="button" aria-pressed="false" aria-controls="looks">
+            <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>
+            <span>Saved fits (<span id="count">0</span>)</span>
+          </button>
+        </div>
+        <div class="looks" id="looks">
+          <article class="look" id="loafers">
+            <a class="open-look" href="#loafers-notes">
+              <div class="crop"><img src="images/loafers.webp" alt="Black leather loafers with a metal bit, worn with charcoal trousers." class="cover" width="920" height="1380"></div>
+              <h3>Loafers<svg class="icon" aria-hidden="true"><use href="#northeast"/></svg></h3>
+            </a>
+            <div class="breakdown" id="loafers-notes">
+              <h4>Sharp from the ground up</h4>
+              <p>Start with polished black loafers. Pair them with pleated trousers and a short-sleeve shirt tucked at the waist.</p>
+              <p>Keep the hem just above the shoe so the leather and hardware show when you stand.</p>
+            </div>
+          </article>
+          <article class="look" id="denim">
+            <a class="open-look" href="#denim-notes">
+              <div class="crop"><img src="images/denim.webp" alt="Dark indigo jacket with plaid cuffs over a white ribbed tank." class="cover" width="900" height="1600"></div>
+              <h3>Denim<svg class="icon" aria-hidden="true"><use href="#northeast"/></svg></h3>
+            </a>
+            <div class="breakdown" id="denim-notes">
+              <h4>A little plaid at the cuff</h4>
+              <p>Layer a dark denim jacket over a plaid shirt and a ribbed white tank. Leave both layers open and finish with straight black trousers.</p>
+              <p>Turn the shirt cuffs back over the jacket sleeves to bring a little color to the wrist.</p>
+            </div>
+          </article>
+          <article class="look" id="polo">
+            <a class="open-look" href="#polo-notes">
+              <div class="crop"><img src="images/polo.webp" alt="Sand-colored polo paired with round, dark sunglasses." class="cover" width="900" height="1200"></div>
+              <h3>Polo<svg class="icon" aria-hidden="true"><use href="#northeast"/></svg></h3>
+            </a>
+            <div class="breakdown" id="polo-notes">
+              <h4>A soft collar for sunny days</h4>
+              <p>Wear a sand polo with olive chinos and low-profile sneakers. Dark sunglasses pick up the deeper shade of the trousers.</p>
+              <p>Leave the top button open. If the hem falls below your front pockets, tuck it in and add a slim belt.</p>
+            </div>
+          </article>
+          <article class="look" id="boxy-shirt">
+            <a class="open-look" href="#boxy-shirt-notes">
+              <div class="crop"><img src="images/boxy-shirt.webp" alt="A boxy beige shirt worn open over a white tank with black trousers." class="cover" width="900" height="1350"></div>
+              <h3>Boxy Shirt<svg class="icon" aria-hidden="true"><use href="#northeast"/></svg></h3>
+            </a>
+            <div class="breakdown" id="boxy-shirt-notes">
+              <h4>Room through the shoulders</h4>
+              <p>Throw a boxy short-sleeve shirt over a fitted white tank. Add high-rise black trousers and simple leather shoes.</p>
+              <p>Tuck in just the tank. The visible waistband gives the loose outer layer a clear stopping point.</p>
+            </div>
+          </article>
+          <article class="look" id="sweater">
+            <a class="open-look" href="#sweater-notes">
+              <div class="crop"><img src="images/sweater.webp" alt="Textured oatmeal sweater above the waistband of ivory trousers." class="cover" width="900" height="1350"></div>
+              <h3>Sweater<svg class="icon" aria-hidden="true"><use href="#northeast"/></svg></h3>
+            </a>
+            <div class="breakdown" id="sweater-notes">
+              <h4>Oatmeal over ivory</h4>
+              <p>Pull a warm beige knit over a white collared shirt. Add ivory trousers and black loafers to echo the sunglasses.</p>
+              <p>Fold the ribbed hem under once so the knit sits at the waist and the shirt collar stays in view.</p>
+            </div>
+          </article>
+        </div>
+        <div id="empty" hidden>
+          <h3>No saved fits yet</h3>
+          <p>Use the bookmark on any look to keep it here.</p>
+          <button class="button primary" type="button">Show all fits</button>
+        </div>
+        <p class="sr-only" id="update" role="status"></p>
+      </div>
+    </section>
+
+    <section class="notes wrap" id="notes" aria-labelledby="notes-title">
+      <div class="notes-photo"><img class="cover" src="images/tailoring.webp" width="1000" height="1500" loading="lazy" alt="Charcoal knit, pinstriped brown trousers and a dark watch in afternoon light."></div>
+      <div class="notes-copy">
+        <p class="eyebrow">The finer details</p>
+        <h2 id="notes-title">Style <em>Notes</em></h2>
+        <details open>
+          <summary>Where should trousers break?</summary>
+          <p>Try them on with the shoes you plan to wear. With loafers, aim for the hem to skim the top of the shoe. With wider denim, let one soft fold settle over the laces.</p>
+        </details>
+        <details>
+          <summary>How do I balance a boxy fit?</summary>
+          <p>Start with the length. A roomy shirt that hits near the hip leaves plenty of leg visible. Pair it with straight trousers and keep the layer underneath close to the body.</p>
+        </details>
+        <details>
+          <summary>How do I mix similar colors?</summary>
+          <p>Vary the texture. A ribbed sweater, smooth cotton shirt and twill trousers each catch light differently, even when all three are shades of cream.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-inner">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">The Reco <em>Avenue.</em></h2>
+          <p class="about-text">Menswear inspiration for everyday life. Start with a piece you already own and find a new way to wear it.</p>
+        </div>
+        <a class="button social" href="https://www.tiktok.com/@therecoavenue" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#tiktok"/></svg>@therecoavenue
+          <svg class="icon small" aria-hidden="true"><use href="#northeast"/></svg><span class="sr-only"> on TikTok (opens in a new tab)</span>
+        </a>
+      </div>
+      <div class="bottom"><span>© The Reco Avenue</span><a href="#home">Back to top <svg class="icon up" aria-hidden="true"><use href="#next"/></svg></a></div>
+    </div>
+  </footer>
+
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <button type="button" aria-label="Close outfit" class="round close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="viewer-grid">
+      <div class="viewer-photo"></div>
+      <div class="viewer-copy">
+        <div class="viewer-body" aria-live="polite" aria-atomic="true">
+          <p class="eyebrow" id="position"></p>
+          <h2 id="viewer-title"></h2>
+          <div id="guide"></div>
+        </div>
+        <div class="viewer-tools">
+          <button class="save-fit" type="button" aria-pressed="false">
+            <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg><span>Save fit</span>
+          </button>
+          <div class="pager">
+            <button type="button" class="round prev" aria-label="Previous outfit"><svg class="icon back" aria-hidden="true"><use href="#next"/></svg></button>
+            <button type="button" class="round next" aria-label="Next outfit"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
