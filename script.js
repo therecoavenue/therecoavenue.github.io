@@ -176,3 +176,12 @@
   renderBookmarks();
   markLocation();
 })();
+
+(() => {
+  const tiktok = "https://www.tiktok.com/@therecoavenue";
+  const photoLink = img => { const a = document.createElement("a"); a.href = tiktok; a.setAttribute("aria-label", (img.alt || "Photo") + " — view The Reco Avenue on TikTok"); a.style.display = "block"; return a; };
+  document.querySelectorAll(".open-look .crop").forEach(crop => { const original = crop.closest(".open-look"); const a = photoLink(crop.querySelector("img")); original.before(a); a.append(crop); });
+  document.querySelectorAll("main img").forEach(img => { const existing = img.closest("a"); if (existing) { existing.href = tiktok; return; } const a = photoLink(img); if (img.parentElement.matches(".print, .detail")) a.style.height = "100%"; img.before(a); a.append(img); });
+  const viewer = document.querySelector(".viewer-photo");
+  if (viewer) { viewer.setAttribute("role", "link"); viewer.setAttribute("aria-label", "View The Reco Avenue on TikTok"); viewer.tabIndex = 0; viewer.style.cursor = "pointer"; viewer.addEventListener("click", () => { window.location.href = tiktok; }); viewer.addEventListener("keydown", event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); window.location.href = tiktok; } }); }
+})();
