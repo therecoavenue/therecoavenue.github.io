@@ -107,8 +107,8 @@
 
   // Alternate frames show the full trouser and shoe pairing in these two looks.
   const fullLooks = {
-    loafers: ["loafer-look", "Striped short-sleeve shirt tucked into pleated tan trousers with black loafers."],
-    sweater: ["layers", "Beige knit and white shirt paired with ivory trousers and black loafers."]
+    loafers: ["tiktok-loafers-02", "Loafer outfit from The Reco Avenue on TikTok."],
+    sweater: ["tiktok-sweater-01", "Sweater outfit from The Reco Avenue on TikTok."]
   };
   const crop = { loafers: "50% 84%", denim: "50% 37%", polo: "50% 34%", "boxy-shirt": "50% 3%", sweater: "50% 49%" };
 
@@ -118,7 +118,7 @@
     const photo = card.querySelector("img").cloneNode();
     const alternate = fullLooks[card.id];
     if (alternate) {
-      photo.src = "images/" + alternate[0] + ".webp";
+      photo.src = "images/" + alternate[0] + ".jpg";
       photo.alt = alternate[1];
     }
     photo.style.objectPosition = crop[card.id];
