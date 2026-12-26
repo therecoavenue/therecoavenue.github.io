@@ -392,3 +392,14 @@ html:has(dialog[open]) { overflow: hidden }
   html { scroll-behavior: auto }
   *, *:before, *:after { transition: none !important }
 }
+
+/* Show the full TikTok images in the site layouts. */
+.cover { object-fit: contain; object-position: center; }
+.crop, .notes-photo { aspect-ratio: 9 / 16; }
+.notes-photo { width: 100%; max-width: 28rem; justify-self: center; }
+.open-look:hover img, .open-look:focus-visible img { transform: none; }
+.print { width: 44%; left: 49%; }
+.print img { object-position: center; transform: none; }
+.snapshot { left: 5%; bottom: 2%; width: 28%; }
+.detail { aspect-ratio: 9 / 16; }
+.stamp { left: 5%; right: auto; top: 2%; }
